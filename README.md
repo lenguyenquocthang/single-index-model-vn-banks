@@ -8,7 +8,7 @@ Sharpe's single-index model (SIM) for **12 listed bank stocks against VN30 (2 Ja
 
 $$r_{it}=\alpha_i+\beta_i\,r_{Mt}+\varepsilon_{it},\qquad \sigma_i^2=\beta_i^2\sigma_M^2+\sigma_{\varepsilon i}^2,\qquad r_{it}=\frac{P_{it}}{P_{i,t-1}}-1$$
 
-Sessions on which any series moves beyond the HOSE ±7% daily limit (price-adjustment days for corporate actions) are removed (23 sessions). Betas by OLS with Newey–West (5 lags) standard errors; Dimson ($t\pm1$) and Blume ($\tfrac23\beta+\tfrac13$) adjustments; Breusch–Pagan $LM=T\sum_{i<j}\hat\rho_{ij}^2\sim\chi^2(66)$ for residual cross-correlation; two-index model with an orthogonalised other-banks factor; EGP trained to 2022, tested 2023–Jul 2024 with a block bootstrap for the Sharpe difference.
+The source prices are not fully adjusted for corporate actions, so the 23 sessions in which any series moves beyond the HOSE ±7% daily limit are removed. Betas by OLS with Newey–West (5 lags) standard errors; Dimson ($t\pm1$) and Blume ($\tfrac23\beta+\tfrac13$) adjustments; Breusch–Pagan $LM=T\sum_{i<j}\hat\rho_{ij}^2\sim\chi^2(66)$ for residual cross-correlation; two-index model with an orthogonalised other-banks factor; EGP portfolio estimated to 2022, tested 2023–Jul 2024 with a block bootstrap for the Sharpe difference.
 
 ## Main findings
 | Item | Result |
@@ -29,13 +29,13 @@ All 12 stocks are VN30 members (large-cap selection), cash dividends are not inc
 | `presentation/` | Scroll presentation following the full study (VI/EN, light/dark) |
 | `report/` | Research report (VI/EN) |
 | `data/` | How to obtain the data (files not included) |
-| `reestimation/` | Python code and results (JSON, figures) |
+| `code/` | Python code and results (JSON, figures) |
 | `SUMMARY.md` | One-page summary |
 
 Save the data file in `data/` first (see `data/README.md`), then:
 
 ```bash
-cd reestimation && pip install -r requirements.txt
+cd code && pip install -r requirements.txt
 python run.py
 python make_figures.py
 ```

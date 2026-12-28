@@ -9,4 +9,4 @@ The price data are **not included** in this repository, because they belong to t
 | Columns | `Date,EIB,VCB,VIB,VPB,TPB,TCB,STB,MBB,HDB,CTG,BID,ACB,VN30` |
 | Format | Sheet `Giá`; keep only dates with a price for every series |
 
-A later download can differ slightly from the data used in the study because providers revise and adjust their series. The published results are in `../reestimation/results/`.
+A later download can differ slightly from the data used in the study because providers revise and adjust their series. The published results are in `../code/results/`.
