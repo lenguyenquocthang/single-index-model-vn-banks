@@ -2,7 +2,7 @@
 
 Sharpe's single-index model (SIM) for **12 listed bank stocks against VN30 (2 Jan 2020 – 19 Jul 2024, 1,111 daily sessions)**, with HAC inference, residual-dependence tests, subperiod stability and an out-of-sample test of the Elton–Gruber–Padberg (EGP) portfolio. Part of my [quant portfolio](https://github.com/lenguyenquocthang/quant-portfolio).
 
-**Pages:** [Landing](https://lenguyenquocthang.github.io/single-index-model-vn-banks/) · [Scroll presentation](https://lenguyenquocthang.github.io/single-index-model-vn-banks/presentation/) · [Research report](https://lenguyenquocthang.github.io/single-index-model-vn-banks/report/)
+**Pages:** [Landing](https://lenguyenquocthang.github.io/single-index-model-vn-banks/) · [Presentation](https://lenguyenquocthang.github.io/single-index-model-vn-banks/presentation/) · [Research report](https://lenguyenquocthang.github.io/single-index-model-vn-banks/report/)
 
 ## Model
 
@@ -26,7 +26,7 @@ All 12 stocks are VN30 members (large-cap selection), cash dividends are not inc
 ## Repository
 | Path | Content |
 |---|---|
-| `presentation/` | Scroll presentation following the full study (VI/EN, light/dark) |
+| `presentation/` | Presentation (Vietnamese/English) |
 | `report/` | Research report (VI/EN) |
 | `data/` | How to obtain the data (files not included) |
 | `code/` | Python code and results (JSON, figures) |
